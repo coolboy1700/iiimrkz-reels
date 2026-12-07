@@ -1,0 +1,11 @@
+{
+  "_about": "Videos hosted in this repo for vidIQ to import. The daily task deletes a file once its post is live on BOTH Instagram and TikTok, then removes its entry here.",
+  "videos": [
+    {"path": "1 - 12PM - Free Rocket Launcher.mp4", "postId": "35073c4d-0e53-46f6-afdb-1f1ce070c91e", "title": "Free Rocket Launcher"},
+    {"path": "2 - 2PM - 15000 Gold Gun.mp4", "postId": "422cadc7-ab14-4ade-9d7b-4e94d49bf699", "title": "$15,000 Gold Gun"},
+    {"path": "3 - 4PM - Secret Candy Fish.mp4", "postId": "d8a9b4d8-ab5e-484b-bc97-d3d09f00bc81", "title": "Secret Candy Fish"},
+    {"path": "4 - 6PM - Naked Guy Watch.mp4", "postId": "0f8d602f-bd9e-4a43-aea4-b89c27a4836b", "title": "Naked Guy = Free Watch"},
+    {"path": "5 - 8PM - Free Gold SMG.mp4", "postId": "d812c0f8-b695-4215-a7dd-b75a7de008a4", "title": "Free Gold SMG"},
+    {"path": "6 - 10PM - Before Lucia Gets Out.mp4", "postId": "2d773521-ad7d-4e2e-a69a-14ac57ca25fb", "title": "Before Lucia Gets Out"}
+  ]
+}
