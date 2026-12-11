@@ -1,40 +1,4 @@
 {
   "_about": "Videos hosted in this repo for vidIQ to import. The daily task deletes a file once its post is live on BOTH Instagram and TikTok, then removes its entry here.",
-  "videos": [
-    {
-      "path": "reels/2026-12-10/reel1.mp4",
-      "postId": "60cca1c8-c98b-4750-9a21-2df7ec074286",
-      "title": "The Immortal Man Pays $2,000"
-    },
-    {
-      "path": "reels/2026-12-10/reel2.mp4",
-      "postId": "5d330431-a268-426f-ae77-fae8be4f3aa2",
-      "title": "2nd Fastest Bike Free + $850"
-    },
-    {
-      "path": "reels/2026-12-10/reel3.mp4",
-      "postId": "387d4b7e-b3ef-4797-9c17-04dc6e2c5a0f",
-      "title": "$25,000 Jewelry Heist"
-    },
-    {
-      "path": "reels/2026-12-10/reel4.mp4",
-      "postId": "2093462b-6057-4b98-88d1-b2b5f68180b1",
-      "title": "Pay $5, Get a Free Speargun"
-    },
-    {
-      "path": "reels/2026-12-10/reel5.mp4",
-      "postId": "f185aeb9-a902-4fbe-ae7c-63f792dd6a31",
-      "title": "Secret Trophy: Bad Luck, I Guess"
-    },
-    {
-      "path": "reels/2026-12-10/reel6.mp4",
-      "postId": "687f98ba-c40d-4168-b6ac-4a7faf8ee976",
-      "title": "Dog on a Jet Ski = $1,200"
-    },
-    {
-      "path": "reels/2026-12-10/reel7.mp4",
-      "postId": "ff819258-bedd-4995-a696-bae26fa098cf",
-      "title": "Steal Any Mod Shop Car"
-    }
-  ]
+  "videos": []
 }
